@@ -8,3 +8,4 @@ fall=false
 halloween=false
 thanksgiving=false
 christmas=false
+hail=false
