@@ -1,11 +1,11 @@
 # Moonvine live config
 version=1.2.0
 update_name=WINTER
-snowy=true
+snowy=false
 spring=false
 summer=false
 fall=false
 halloween=false
 thanksgiving=false
-christmas=false
-hail=false
+christmas=true
+hail=true
